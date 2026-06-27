@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "Gymnasium Companion",
+    "slug": "gymnasium-companion",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#2C3E91"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.gymnasiumcompanion.app"
+    },
+    "android": {
+      "package": "com.gymnasiumcompanion.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#2C3E91"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
